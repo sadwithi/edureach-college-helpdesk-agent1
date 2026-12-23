@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cse",
+    "category": "Engineering",
+    "title": "Computer Science",
+    "description": "Master full-stack development, AI, and cybersecurity with industry-led projects.",
+    "icon": "computer",
+    "tone": "primary",
+    "question": "What does the Computer Science program include?"
+  },
+  {
+    "id": "analytics",
+    "category": "Management",
+    "title": "Business Analytics",
+    "description": "Analyze market trends and drive organizational growth using data-driven insights.",
+    "icon": "analytics",
+    "tone": "tertiary",
+    "question": "What is the Business Analytics program?"
+  },
+  {
+    "id": "civil",
+    "category": "Design",
+    "title": "Civil Engineering",
+    "description": "Build the infrastructure of tomorrow with sustainable and modern urban planning.",
+    "icon": "architecture",
+    "tone": "secondary",
+    "question": "What is the Civil Engineering program?"
+  }
+]

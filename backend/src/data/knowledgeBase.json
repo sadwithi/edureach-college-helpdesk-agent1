@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "type": "general",
+    "text": "EduQuery Help Desk answers student questions about courses, admissions, fees, and placements."
+  },
+  {
+    "id": 2,
+    "type": "general",
+    "text": "EduQuery is a UGC accredited university. The help desk describes it as a top tier institution."
+  },
+  {
+    "id": 3,
+    "type": "course",
+    "text": "The Computer Science program is a 4 year B.Tech in the Engineering category. It covers full-stack development, artificial intelligence, machine learning, data structures, and cybersecurity, with industry-led projects."
+  },
+  {
+    "id": 4,
+    "type": "course",
+    "text": "Business Analytics is a Management program. Students analyze market trends and support organizational growth with data-driven insights."
+  },
+  {
+    "id": 5,
+    "type": "course",
+    "text": "Civil Engineering is a Design program. Students learn sustainable construction and modern urban planning so they can build future infrastructure."
+  },
+  {
+    "id": 6,
+    "type": "course",
+    "text": "Popular programs at EduQuery are Computer Science, Business Analytics, and Civil Engineering."
+  },
+  {
+    "id": 7,
+    "type": "admission",
+    "text": "Admission eligibility is a minimum of 60 percent in 12th grade core subjects. Engineering applicants need PCM. PCB is accepted for related seats."
+  },
+  {
+    "id": 8,
+    "type": "admission",
+    "text": "Applicants must qualify through the National Entrance Test, also called NET, or the University Merit Exam. The University Merit Exam is held in May."
+  },
+  {
+    "id": 9,
+    "type": "admission",
+    "text": "Counseling is a personal interaction session. It maps a student's goals to the curriculum after eligibility and the entrance exam are complete."
+  },
+  {
+    "id": 10,
+    "type": "admission",
+    "text": "The admission process has three steps: check 12th grade marks, take the entrance examination, and attend counseling."
+  },
+  {
+    "id": 11,
+    "type": "admission",
+    "text": "The primary application deadline is 15 July every year. Students who apply by March can be considered for a scholarship."
+  },
+  {
+    "id": 12,
+    "type": "admission",
+    "text": "International boards are accepted. IB, A-Levels, and other international certificates are reviewed for equivalency."
+  },
+  {
+    "id": 13,
+    "type": "admission",
+    "text": "A student can apply for multiple courses. One application form accepts up to 3 course preferences."
+  },
+  {
+    "id": 14,
+    "type": "fee",
+    "text": "The annual fee structure is Rs 180000 for Computer Science, Rs 160000 for Business Analytics, and Rs 150000 for Civil Engineering."
+  },
+  {
+    "id": 15,
+    "type": "fee",
+    "text": "Merit scholarships are reviewed for applications submitted by March. Scholarship decisions use entrance rank and the 12th grade score."
+  },
+  {
+    "id": 16,
+    "type": "placement",
+    "text": "The average placement package is 6 LPA."
+  },
+  {
+    "id": 17,
+    "type": "placement",
+    "text": "The highest placement package is 18 LPA."
+  },
+  {
+    "id": 18,
+    "type": "placement",
+    "text": "The placement rate for the 2023 batch was 94 percent."
+  },
+  {
+    "id": 19,
+    "type": "placement",
+    "text": "The placement cell works with more than 500 global recruiters to help students find roles."
+  },
+  {
+    "id": 20,
+    "type": "placement",
+    "text": "Top hiring partners are TechCorp, Glo-Data, Nexus AI, Fin-Solve, Edu-Next, and Blue-Chip."
+  },
+  {
+    "id": 21,
+    "type": "placement",
+    "text": "Career support covers placement statistics, average package, highest package, and recruiter partnerships."
+  },
+  {
+    "id": 22,
+    "type": "general",
+    "text": "Students do not need to log in to ask the help desk about courses, admissions, fees, or placements."
+  },
+  {
+    "id": 23,
+    "type": "admission",
+    "text": "Early applications submitted by March stay eligible for scholarship review. The regular application window still closes on 15 July."
+  },
+  {
+    "id": 24,
+    "type": "course",
+    "text": "Computer Science course duration is 4 years and includes artificial intelligence, machine learning, and data structures."
+  }
+]
